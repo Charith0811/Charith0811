@@ -5,7 +5,7 @@
 
 - 🎓 First-year BTech CSE AI & ML student
 - 🤖 Interested in Artificial Intelligence and Machine Learning
-- 💻 Learning Python, Java and Web Development
+- 💻 Learning Python and Web Development
 - 🚀 Building projects and exploring new technologies
 - 🎯 Aspiring AI/ML Engineer
 
